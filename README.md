@@ -1,13 +1,13 @@
 # LCD White DS
 
-Nintendo DSシリーズの上下画面を白一色にするHomebrewです。
+A homebrew app that displays solid white on both screens of Nintendo DS family systems.
 
-[ダウンロード（.nds・ソース）](https://github.com/555happy/lcd-white-ds/releases/latest)
+[Download the .nds file and source code](https://github.com/555happy/lcd-white-ds/releases/latest)
 
-- **DS / DS Lite** — Homebrew対応のフラッシュカードから起動。
-- **DSi / DSi LL** — TWiLight Menu++などから起動。DSiモードでは最大輝度を指定します。
-- **3DS / 2DS系** — TWiLight Menu++などから起動。最大輝度とスリープ時の点灯は未確認です。
+- **DS / DS Lite** — Launch from a homebrew-compatible flashcart.
+- **DSi / DSi XL** — Launch from TWiLight Menu++ or a compatible loader. In DSi mode, the app requests maximum brightness.
+- **3DS / 2DS family** — Launch from TWiLight Menu++ or a compatible loader. Maximum brightness and whether the screens stay lit during sleep are unverified.
 
-アプリ側で自動スリープを無効にします。実機での動作は未検証です。
+The app disables automatic sleep. Operation on physical hardware has not been tested.
 
-**終了** — `L + R + START + SELECT` を同時押し。戻り先は起動方法によって異なります。
+**Exit** — Press `L + R + START + SELECT` together. Where you return depends on the loader.
